@@ -1,0 +1,1 @@
+Design pattern examples from 'Design patterns for dummies' book.
